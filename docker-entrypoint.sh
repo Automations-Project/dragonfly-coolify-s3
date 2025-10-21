@@ -71,6 +71,11 @@ if [ -n "$VMODULE" ]; then
   set -- "$@" --vmodule="$VMODULE"
 fi
 
+# Add password if REDIS_PASSWORD is set (for Coolify compatibility)
+if [ -n "${REDIS_PASSWORD:-}" ]; then
+  set -- "$@" --requirepass "$REDIS_PASSWORD"
+fi
+
 # Allow extra flags via whitespace-separated EXTRA_FLAGS
 if [ -n "${EXTRA_FLAGS:-}" ]; then
     # Safely append each flag from EXTRA_FLAGS to the argument vector.

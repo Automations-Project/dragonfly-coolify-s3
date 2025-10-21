@@ -28,6 +28,7 @@ A minimal wrapper image around `docker.dragonflydb.io/dragonflydb/dragonfly:late
 - **S3_EC2_METADATA**: `true` to enable EC2 metadata credentials (default `false`).
 - **VMODULE**: Dragonfly vmodule setting, e.g. `*=3`.
 - **LOGTOSTDERR**: `true` to log to stderr (default `true`).
+- **REDIS_PASSWORD**: Password for authentication (adds `--requirepass` flag). Coolify-compatible.
 - **EXTRA_FLAGS**: Extra flags appended verbatim to the dragonfly command (advanced).
 
 Authentication and region are taken from standard AWS providers (set as needed):
