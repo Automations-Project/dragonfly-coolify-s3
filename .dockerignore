@@ -1,0 +1,20 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Local files
+.DS_Store
+Thumbs.db
+
+# Dev docs and exports
+.dev-docs/
+.dev-docs/structure_exports/
+
+# Node & dependency caches
+node_modules/
+**/__pycache__/
